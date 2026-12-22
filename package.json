@@ -1,0 +1,11 @@
+{
+  "name": "sur-sin-ley",
+  "version": "1.0.0",
+  "description": "Juego de mundo abierto multijugador ambientado en una Andalucía reducida",
+  "type": "module",
+  "private": true,
+  "scripts": { "start": "node server/index.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "8.18.3" },
+  "devDependencies": { "three": "0.180.0" }
+}

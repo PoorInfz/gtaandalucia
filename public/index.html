@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Sur Sin Ley</title>
+<meta name="claude:search" content="Sur Sin Ley es un juego 3D multijugador de mundo abierto y acción en una Andalucía a escala reducida: conduce, haz encargos, corre carreras y escapa de la patrulla por ciudades, pueblos, sierra y costa. En español, con mapa, minimapa, ciclo de día y noche y chat.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Barlow+Semi+Condensed:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud" hidden>
+  <div id="top"><div id="cash">0 €</div><div id="abanico" title="Búsqueda"></div><div id="arma"></div></div>
+  <div id="obj"></div>
+  <div id="lugar"></div>
+  <div id="mini"><canvas id="mm" width="380" height="380"></canvas><div id="vida"><i></i></div></div>
+  <div id="vel"><b>0</b><span>km/h</span><em></em></div>
+  <div id="mira"></div>
+  <div id="pista"></div>
+  <div id="avisos"></div>
+  <div id="chat"><div id="log"></div><input id="msg" maxlength="100" placeholder="Escribe y pulsa Intro" hidden aria-label="Mensaje de chat"></div>
+  <div id="red"></div>
+  <div id="cuenta"></div>
+  <div id="flash"></div>
+</div>
+<div id="tactil" hidden><div id="joy"><i></i></div><div id="look"></div>
+  <div id="btns"><button data-k="KeyE">Usar</button><button data-k="Space">Salto<br>freno</button><button data-k="fire">Fuego</button><button data-k="ShiftLeft">Correr</button><button data-k="Digit0">Arma</button><button data-k="KeyM">Mapa</button></div></div>
+<div id="mapa" class="capa" hidden><canvas id="mapc"></canvas><header><h2>Andalucía</h2><p id="mapinfo">Haz clic para marcar un destino. Rueda para acercar, arrastra para mover.</p><button id="mapx">Cerrar</button></header><ul id="ley"></ul></div>
+<div id="dialogo" class="capa" hidden><div class="caja"><h2></h2><p></p><div class="ops"></div></div></div>
+<div id="muerte" hidden></div>
+<div id="inicio" class="capa">
+  <div class="cartel">
+    <h1>Sur<br>Sin Ley</h1>
+    <p id="sub">Una Andalucía entera para conducirla mal.</p>
+    <form id="f"><label for="nom">Tu nombre</label><input id="nom" maxlength="16" autocomplete="off" placeholder="Forastero">
+      <fieldset><legend>Camisa</legend><div id="cols"></div></fieldset>
+      <label class="chk"><input type="checkbox" id="pas"> Modo pasivo: ni disparo ni me disparan otros jugadores</label>
+      <button id="go" disabled>Levantando Andalucía…</button></form>
+    <p id="estado"></p>
+  </div>
+  <dl id="teclas"><div><dt>WASD</dt><dd>andar y conducir</dd></div><div><dt>E</dt><dd>subir a un vehículo, hablar, comprar</dd></div><div><dt>Ratón</dt><dd>mirar y disparar</dd></div><div><dt>Espacio</dt><dd>saltar, freno de mano</dd></div><div><dt>Mayús</dt><dd>correr</dd></div><div><dt>1 a 4</dt><dd>armas</dd></div><div><dt>M</dt><dd>mapa y destino</dd></div><div><dt>T</dt><dd>chat</dd></div><div><dt>R</dt><dd>radio</dd></div><div><dt>H</dt><dd>claxon</dd></div><div><dt>Esc</dt><dd>soltar el ratón</dd></div></dl>
+</div>
+<script type="module" src="js/main.js"></script>
+</body></html>
