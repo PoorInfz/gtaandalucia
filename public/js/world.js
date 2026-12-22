@@ -185,8 +185,6 @@ export function ground(x, z) {
   return Math.max(at(H, x, z), bridgeAt(x, z));
 }
 export const onStreet = (x, z) => { const c = cityAt(x, z, 30); return !!c && tileState(c, x, z) === 1; };
-// altura visible del pavimento sobre el suelo físico: calzada, acera o carretera
-export function alza(x, z) { const c = cityAt(x, z, 30); if (c && tileState(c, x, z)) { const [a, b] = toLocal(c, x, z), k = v => Math.abs(v - Math.round(v / P) * P); return !c.arena && k(a) > SW && k(b) > SW ? .02 : .04; } const d = roadDistAt(x, z); return d < 6.2 ? .18 : 0; }
 export const inTile = (x, z) => { const c = cityAt(x, z, 30); return c ? tileState(c, x, z) : 0; };
 export function waterAt(x, z) { const k = clamp(Math.round((z - Z0) / CELL), 0, NZ - 1) * NX + clamp(Math.round((x - X0) / CELL), 0, NX - 1); return Math.max(0, rivW[k]); }
 export const terrainH = (x, z) => at(H, x, z);

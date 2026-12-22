@@ -31,27 +31,8 @@ Abre `http://localhost:3000`. Quien entre en la misma dirección juega contigo. 
 | `public/js/world.js` | Geografía, relieve, carreteras, manzanas y colisiones (determinista) |
 | `public/js/scenery.js`, `builder.js`, `landmarks.js` | Geometría y carga por cercanía |
 | `public/js/main.js` | Bucle, físicas, tráfico, patrulla, encargos y jugadores remotos |
-| `public/js/recursos.js`, `models.js`, `plantas.js` | Carga de lo exportado desde Blender: materiales, vehículos, personas y vegetación |
-| `public/js/post.js` | Oclusión ambiental, resplandor y mapeo tonal |
-| `arte/*.py` | Modelos y texturas, generados con Blender |
 | `public/js/missions.js` | Misiones y carreras: se amplían editando los datos |
 | `public/js/net.js` | Red: servidor propio o sala de la página publicada |
-
-## Gráficos
-
-Modelos, texturas y vegetación se generan con Blender 5 (módulo `bpy`) a partir de los guiones de `arte/`, todos con diseño propio. El resultado ya está en `public/assets`, así que Blender sólo hace falta para cambiarlos:
-
-```bash
-pip install bpy numpy scipy scikit-image pillow
-```
-
-```bash
-cd arte && python superficies.py && python grano.py && python fachadas.py && python coches.py && python gente.py && python plantas.py && python empaqueta.py
-```
-
-La calidad (Baja, Media, Alta) se elige en la pantalla de inicio; `?q=0`, `?q=1` o `?q=2` la fuerza. Si el equipo no llega, el juego baja la resolución solo.
-
-## Notas
 
 El tráfico, los peatones y la patrulla se simulan en cada navegador, así que cada jugador ve los suyos. Cada cliente informa de su propio estado y el servidor no arbitra: es un juego para gente de confianza, no a prueba de trampas.
 
