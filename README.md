@@ -46,7 +46,7 @@ pip install bpy numpy scipy scikit-image pillow
 ```
 
 ```bash
-cd arte && python superficies.py && python grano.py && python fachadas.py && python coches.py && python gente.py && python plantas.py
+cd arte && python superficies.py && python grano.py && python fachadas.py && python coches.py && python gente.py && python plantas.py && python empaqueta.py
 ```
 
 La calidad (Baja, Media, Alta) se elige en la pantalla de inicio; `?q=0`, `?q=1` o `?q=2` la fuerza. Si el equipo no llega, el juego baja la resolución solo.

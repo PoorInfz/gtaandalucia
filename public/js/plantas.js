@@ -4,7 +4,7 @@ import * as W from './world.js';
 import { R } from './recursos.js';
 import { sinVolteo } from './builder.js';
 const K = ['olivo', 'naranjo', 'cipres', 'palma', 'pino', 'encina', 'mata', 'pita'], TAM = { palma: .95, cipres: .92 };
-const geo = n => { const p = R.plantas[n][0], g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(p.pos.a, 3)); g.setAttribute('normal', new T.BufferAttribute(p.nor.a, 3)); const u = p.uv.a.slice(); for (let i = 1; i < u.length; i += 2) u[i] = 1 - u[i]; g.setAttribute('uv', new T.BufferAttribute(u, 2)); if (p.col) g.setAttribute('color', new T.BufferAttribute(p.col.a, p.col.n)); g.setIndex(new T.BufferAttribute(p.idx.a, 1)); return g; };
+const geo = n => { const p = R.plantas[n][0], g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(p.pos, 3)); g.setAttribute('normal', new T.BufferAttribute(p.nor, 3)); const u = p.uv.slice(); for (let i = 1; i < u.length; i += 2) u[i] = 1 - u[i]; g.setAttribute('uv', new T.BufferAttribute(u, 2)); if (p.col) g.setAttribute('color', new T.BufferAttribute(p.col, 3)); g.setIndex(new T.BufferAttribute(p.idx, 1)); return g; };
 const VIENTO = 'vec4 wO = instanceMatrix * vec4(0., 0., 0., 1.); float wF = position.y * position.y * AMP; transformed.x += sin(uT * 1.6 + wO.x * .3 + position.y * .6) * wF; transformed.z += cos(uT * 1.3 + wO.z * .3 + position.x) * wF;';
 const M4 = new T.Matrix4(), Q = new T.Quaternion(), UP = new T.Vector3(0, 1, 0), V = new T.Vector3(), S = new T.Vector3(), C = new T.Color();
 export class Plantas {
