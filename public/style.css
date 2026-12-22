@@ -9,7 +9,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{out
 h1{font:400 clamp(52px,9vh,84px)/.88 var(--d);color:var(--albero);margin-bottom:14px}
 #sub{font-size:20px;margin-bottom:26px;max-width:18em}
 form{display:grid;gap:10px}#nom{height:48px;padding:0 14px;font-size:20px;background:var(--cal);color:var(--tinta);border:0;border-radius:4px;user-select:text;width:100%}
-fieldset{border:0;padding:0}legend{padding:0 0 6px}#cols{display:flex;flex-wrap:wrap;gap:8px}#cols button{width:34px;height:34px;border-radius:50%;border:3px solid transparent;background-clip:padding-box}#cols button[aria-pressed=true]{border-color:var(--cal);transform:scale(1.12)}
+fieldset{border:0;padding:0}legend{padding:0 0 6px}#cols{display:flex;flex-wrap:wrap;gap:8px}#cols button{width:34px;height:34px;border-radius:50%;border:3px solid transparent;background-clip:padding-box}#cal{display:flex;gap:8px}#cal button{flex:1;padding:8px 6px;border:2px solid currentColor;border-radius:8px;background:none;color:inherit;font:inherit;cursor:pointer;opacity:.7}#cal button[aria-pressed=true]{opacity:1;background:var(--cal);color:#1b2a3a;border-color:var(--cal)}#cols button[aria-pressed=true]{border-color:var(--cal);transform:scale(1.12)}
 .chk{display:flex;gap:9px;align-items:center;font-size:16px}.chk input{width:20px;height:20px;accent-color:var(--albero);flex:none}
 #go,.ops button,#mapx{background:var(--rojo);border:0;border-radius:4px;color:#fff;font:400 22px/1 var(--d);min-height:58px;padding:0 20px}#go:hover:enabled,.ops button:hover,#mapx:hover{background:#e04c3a}#go:disabled{background:#0c3260;font-size:17px;cursor:progress}
 #estado{margin-top:14px;font-size:15px;min-height:1.4em}
@@ -37,3 +37,5 @@ fieldset{border:0;padding:0}legend{padding:0 0 6px}#cols{display:flex;flex-wrap:
 body.movil #mini{bottom:auto;top:16px;transform:scale(.6);transform-origin:0 0}body.movil #red{display:none}body.movil #chat{left:140px;top:60px;width:36vw}body.movil #obj{font-size:15px}
 @media(max-width:820px){#teclas{display:none}.cartel{width:100%;border-right:0}#red{display:none}}@media(max-height:560px){#teclas{font-size:14px}h1{font-size:44px}#sub{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+@media(max-height:760px){.cartel{padding-block:16px!important;justify-content:flex-start!important;overflow-y:auto}.cartel h1{font-size:34px!important;margin:0!important}.cartel fieldset,.cartel form{margin-block:6px}#cols button{width:28px;height:28px}}
